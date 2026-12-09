@@ -10,7 +10,7 @@ namespace Tyuiu.BochantsevAV.Sprint6.Task6.V19
         {
             InitializeComponent();
         }
-        string openFilePath;
+        string openFilePath = "";
         DataService ds = new DataService();
 
         private void buttonOpenFile_BAV_Click(object sender, EventArgs e)
