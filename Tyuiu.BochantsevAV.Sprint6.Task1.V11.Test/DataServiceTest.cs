@@ -28,7 +28,7 @@ namespace Tyuiu.BochantsevAV.Sprint6.Task1.V11.Test
                 23.76
             };
 
-            Assert.AreEqual(wait.Length, res.Length);
+            Assert.HasCount(wait.Length, res);
 
             for (int i = 0; i < wait.Length; i++)
             {
